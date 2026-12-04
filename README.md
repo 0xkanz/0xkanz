@@ -1,16 +1,16 @@
-## Hi there 👋
+# Ozkan Eminoglu
 
-<!--
-**0xkanz/0xkanz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Management Information Systems (B.Sc., High Honor, AQAS) graduate focused on **data analysis**, **statistical modeling**, and **web/mobile application development**.
 
-Here are some ideas to get you started:
+### Highlighted Projects
+- **Wallet Super App (In Progress):** Mobile application exploring wallet flows, verification, and reward/airdrop mechanics built with Flutter (Dart) and JavaScript.
+- **Web Development:** Personal portfolio (`ozkaneminoglu.com`), QR menu platform (`zody.fun`), and responsive web interfaces built with HTML, CSS, and JavaScript.
+- **Data Analysis & Modeling:** Exploratory data analysis, CRISP-DM workflows, and classification modeling using Python and R (kNN).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Core Stack
+- **Data & Analytics:** Python, R, SQL, SPSS, Pajek, Excel
+- **Web & Mobile:** HTML, CSS, JavaScript, Flutter (Dart)
+
+### Links
+- **Portfolio:** https://ozkaneminoglu.com
+- **LinkedIn:** https://linkedin.com/in/ozkan-eminoglu
